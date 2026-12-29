@@ -134,7 +134,7 @@ def camera_intrinsics(
   camera_angle = np.arctan2(sensor_width / 2.0, focal_length) * 2
   return sunds.specs_utils.CameraIntrinsics.from_fov(
       img_shape=img_shape,
-      fov_in_degree=(camera_angle * img_shape[0] / img_shape[1], camera_angle),
+      fov_in_degree=(camera_angle * img_shape[0] / img_shape[1], camera_angle),  # pyrefly: ignore[bad-argument-type]
   )
 
 
